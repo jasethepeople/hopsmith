@@ -1,0 +1,12 @@
+.App section {
+  margin-bottom: 20px;
+}
+
+.App section h2 {
+  margin-top: 0;
+}
+
+.App section p {
+  margin: 5px 0 0;
+  font-size: 1em;
+}
